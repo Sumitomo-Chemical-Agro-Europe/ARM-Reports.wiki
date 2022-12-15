@@ -184,8 +184,8 @@ Use the full Product name like it is mentioned in the ARM dictionary (treatment 
 
 ---------------------------------------
 
-<b><em>Maximum 1 page (in English) – <mark> For trial evaluating biostimulants and PGR products
-</mark>
+<b><em>Maximum 1 page (in English) – <span class="bg-info text-success"> For trial evaluating biostimulants and PGR products
+</span>
 
 Trial validation</b>
 
