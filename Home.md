@@ -155,7 +155,7 @@ Clean any import coming from the Pertinent Protocol notes.
 Then, discuss the results according to the guidelines below.
 
 ---------------------------------------
-<b><em>Maximum 1 page (in English) – <mark> For trial evaluating conventional phytosanitary products and biocontrol products </mark>
+<b><em>!!! For trial evaluating conventional phytosanitary products and biocontrol products !!! - Maximum 1 page (in English) 
 
 Trial validation</b>
 
@@ -184,7 +184,7 @@ Use the full Product name like it is mentioned in the ARM dictionary (treatment 
 
 ---------------------------------------
 
-<b><em>Maximum 1 page (in English) – <p style='color:red'>For trial evaluating biostimulants and PGR products</p>
+<b><em>!!! For trial evaluating biostimulants and PGR products !!! - Maximum 1 page (in English)
 
 Trial validation</b>
 
@@ -217,7 +217,7 @@ Concise explanation of results with fair interpretation of the data without any 
 
 Write a summary of the discussion.
 Indicate the name of the report authors. Don’t forget to put the report date.
-<mark>Put concise summary and try do not duplicate pertinent notes part. Instead of copy of Pertinent notes please add relevant comments. </mark>
+__Put concise summary and try do not duplicate pertinent notes part. Instead of copy of Pertinent notes please add relevant comments.__
 
 ### Tables of results (from the Assessment data sheet) in the ARM dat file
 
