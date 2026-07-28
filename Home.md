@@ -113,17 +113,17 @@ The goal of this step is to change the orientation of the treatment to landscape
 
 To put in landacape orientation, please follow the steps below:
 
-    1) Insert a break on the page that is before the treatment list (the crop, pest and soil description).
+1) Insert a break on the page that is before the treatment list (the crop, pest and soil description).
 
 ![Image5](https://user-images.githubusercontent.com/107858242/207804732-2c2e706a-2086-42b8-b65f-d80a942f57d4.png)
 
-    2) Insert a line break just after the treatment list
+2) Insert a line break just after the treatment list
 
-    3) Click anywhere on the treatment list and change orientation to landscape
+3) Click anywhere on the treatment list and change orientation to landscape
 
  ![Image7](https://user-images.githubusercontent.com/107858242/207806728-5ccd0370-ef36-4017-9781-20408d092c07.png)
 
-3)	Delete the 2 blank pages automatically created by word
+4)	Delete the 2 blank pages automatically created by word
 At the end, you should end up with this format:
  
 ![Image9](https://user-images.githubusercontent.com/107858242/207811065-9a7233a9-4991-421e-9964-a27da9fbfc6e.png)
