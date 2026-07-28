@@ -21,8 +21,7 @@ Most of the content will come automatically from ARM and will be sorted out acco
 
 ## Save as
 
-Save the ARM dat file and the report with the same name, the CRO trial ID followed by the SCAE GRIS trial ID and separated using an underscore:
-“CRO Trial ID”_”SCAE GRIS Trial ID”
+Save the ARM dat file and the report with the same name, the SCAE GRIS trial ID followed by the CRO trial ID and separated using underscore. "SCAE GRIS Trial ID_CRO Trial ID"
 
 <a name="install" />
 
