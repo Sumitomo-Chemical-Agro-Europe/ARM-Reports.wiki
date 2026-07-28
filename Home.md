@@ -17,13 +17,13 @@ Most of the content will come automatically from ARM and will be sorted out acco
 1. <a href="#arm_info">How to fill ARM Information?</a>
 
 
+<a name="save_as" />
 
 ## Save as
 
 Save the ARM dat file and the report with the same name, the CRO trial ID followed by the SCAE GRIS trial ID and separated using an underscore:
 “CRO Trial ID”_”SCAE GRIS Trial ID”
 
-<a name="save_as" />
 
 ## How to install?
 
