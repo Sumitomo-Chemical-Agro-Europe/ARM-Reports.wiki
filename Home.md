@@ -39,7 +39,7 @@ Please check install instructions here : <a href="https://github.com/Sumitomo-Ch
 
 ![Image1](Images/Image1.png)
 
-2) in other tabs, please select the las version of the Sumitomo view (Sumitomo_view_#.trl):
+2) In other tabs, please select the las version of the Sumitomo view (Sumitomo_view_#.trl):
 
 
 ![Image2](Images/Image2.png)
@@ -131,14 +131,6 @@ At the end, you should end up with this format:
 <a name="arm_info" />
 
 ## How to fill ARM Information?
-
-### How to fill the General Trial Information?
-
-Affiliate Restricted can be left blank and Trial Contracted has to filled with Yes.
-
-
-![Image3](https://user-images.githubusercontent.com/107858242/207863765-9301aa79-c351-4afc-9e5b-8b93916f8f6e.png)
-
 
 ### How to fill in the Maintenance tab?
 
