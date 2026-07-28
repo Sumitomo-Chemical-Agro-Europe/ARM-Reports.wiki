@@ -24,32 +24,36 @@ Most of the content will come automatically from ARM and will be sorted out acco
 Save the ARM dat file and the report with the same name, the CRO trial ID followed by the SCAE GRIS trial ID and separated using an underscore:
 “CRO Trial ID”_”SCAE GRIS Trial ID”
 
+<a name="install" />
 
 ## How to install?
 
 Please check install instructions here : <a href="https://github.com/Sumitomo-Chemical-Agro-Europe/ARM-Reports#readme">Installation instructions</a>
 
+<a name="use" />
 
 ## How to use the set to print out?
 
-    a)	In the assessment data tab, please select the last version of the Sumitomo view (sumitomo_view_#):
+1) In the assessment data tab, please select the last version of the Sumitomo view (sumitomo_view_#):
 
 
 ![Image1](Images/Image1.png)
 
-
-    b)	In the print reports, please select the last version of the Sumitomo set (Sumitomo_set_#):
-
-
-![Image1](https://user-images.githubusercontent.com/107858242/207862233-c865af7f-1569-436a-9cfd-14d305e5c867.png)
-
-    c)	After clicking on Next , in the print menu, select Print to word and please pay attention to use the options as indicated on the screenshot below:
+2) in other tabs, please select the las version of the Sumitomo view (Sumitomo_view_#.trl):
 
 
-![Image2](https://user-images.githubusercontent.com/107858242/207862397-a54da819-31c1-4b32-93cd-e3112aa3b18e.png)
+![Image2](Images/Image2.png)
+
+3) In the print reports, please select the last version of the Sumitomo set (Sumitomo_set_#):
+
+![Image3](Images/Image3.png)
 
 
-    d)	As indicated by the ARM pop up, once the Word document is opened, please select all (Ctrl + A) and then press F9. This step is mandatory to display the trial map correctly.
+4) After clicking on Next , in the print menu, select Print to word and please pay attention to use the options as indicated on the screenshot below:
+
+![Image4](Images/Image4.png)
+
+5) As indicated by the ARM pop up, once the Word document is opened, please select all (Ctrl + A) and then press F9. This step is mandatory to display the trial map correctly.
 
 <a name="obtained" />
 
@@ -57,33 +61,30 @@ Please check install instructions here : <a href="https://github.com/Sumitomo-Ch
 
 Below sections coming automatically from ARM and sorted out automatically according to the Sumitomo set and Sumitomo view.
 
-1) Header
-2) General Trial Information
--Page break-
-3) Crop description
-4) Pest description
-5) Soil description
--Page break-
-6) Treatment list
--Page break-
-7) Application information
-8) Application Equipment Information
-9) Crop Information At Each Application
-10) Pest Stage At Each Application
--Page break-
-11) Maintenance
-12) Activity Log chart
--Page break-
-13) Pertinent Trial Notes
-14) Conclusion
--Page break-
-15) AOV Mean tables
-16) ARM codes explanations
--Page break-
-17) Assessment Data Plot tables
--Page break-
-18) Trial map
-19) Weather data
+1.	Header
+2.	General Trial 
+3.	Regulation
+4.	Site and design
+5.	Controlled Environment (if relevant).
+6.	Crop description
+7.	Pest description
+8.	Soil description 
+9.	Treatment list 
+10.	Application information
+11.	Crop Information At Each Application
+12.	Pest Stage At Each Application 
+13.	Application Equipment Information
+14.	Treatment Application Comments
+15.	Equipement (if relevant)
+16.	Maintenance
+17.	Notes 
+18.	Objectives / Conclusion
+19.	AOV Mean tables
+20.	ARM codes explanations 
+21.	Assessment Data Plot tables 
+22.	Trial map
+23.	Weather data
+
 
 <a name="word" />
 
@@ -144,14 +145,21 @@ Affiliate Restricted can be left blank and Trial Contracted has to filled with Y
 Please record here the maintenance (cover) sprays. Use the option “Shrink Font to Fit” to enter text in Portrait orientation.
 
 
-### How to fill in the Activity log chart ?
+### How to fill in the Note chart ?
 
-Fill in this section carefully all along the trial ‘life’. Consider this section as a ‘dialog box’ or the trial diary, recording any important information related to irrigation, artificial inoculation, monitoring (leaf sampling), climate (rain, storm, hail), protocol deviations, assessment (absence of disease, targeted disease), etc.
+Fill in this section carefully all along the trial ‘life’. Consider this section as a ‘dialog box’ or the trial diary, recording any important information related to irrigation, artificial inoculation, monitoring (leaf sampling), climate (rain, storm, hail), protocol deviations, assessment (absence of disease, targeted disease), etc. Please use the context "GENTRI" (General Trial) to enter the information.
 
-### How to fill in the Pertinent Trial notes in the ARM dat file?
+### How to fill in the Deviation tab?
 
-Clean any import coming from the Pertinent Protocol notes.
-Then, discuss the results according to the guidelines below.
+If there is any deviation from the protocol, please entered it in the deviation tab. 
+
+![Image5](Images/Image5.png)
+
+### How to fill in the “Result” part in the ARM dat file?
+
+![Image6](Images/Image6.png)
+
+
 
 ---------------------------------------
 <b><em>!!! For trial evaluating conventional phytosanitary products and biocontrol products !!! - Maximum 1 page (in English) 
