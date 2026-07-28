@@ -16,27 +16,26 @@ Most of the content will come automatically from ARM and will be sorted out acco
 1. <a href="#word">Manual inputs to be done in Word document</a>
 1. <a href="#arm_info">How to fill ARM Information?</a>
 
-<a name="save_as" />
+
 
 ## Save as
 
 Save the ARM dat file and the report with the same name, the CRO trial ID followed by the SCAE GRIS trial ID and separated using an underscore:
 “CRO Trial ID”_”SCAE GRIS Trial ID”
 
-<a name="install" />
+
 
 ## How to install?
 
 Please check install instructions here : <a href="https://github.com/Sumitomo-Chemical-Agro-Europe/ARM-Reports#readme">Installation instructions</a>
 
-<a name="use" />
 
 ## How to use the set to print out?
 
     a)	In the assessment data tab, please select the last version of the Sumitomo view (sumitomo_view_#):
 
 
-![Image1](https://user-images.githubusercontent.com/107858242/207833184-43a76508-238f-4c46-8b76-94da71ef9769.png)
+![Image1](Images/Image1.png)
 
 
     b)	In the print reports, please select the last version of the Sumitomo set (Sumitomo_set_#):
