@@ -138,7 +138,7 @@ Please record here the maintenance (cover) sprays. Use the option “Shrink Font
 
 ### How to fill in the Note chart ?
 
-Fill in this section carefully all along the trial ‘life’. Consider this section as a ‘dialog box’ or the trial diary, recording any important information related to irrigation, artificial inoculation, monitoring (leaf sampling), climate (rain, storm, hail), protocol deviations, assessment (absence of disease, targeted disease), etc. Please use the context "GENTRI" (General Trial) to enter the information.
+Fill in this section carefully all along the trial ‘life’. Consider this section as a ‘dialog box’ or the trial diary, recording any important information related to irrigation, artificial inoculation, monitoring (leaf sampling), climate (rain, storm, hail), assessment (absence of disease, targeted disease), etc. Please use the context "GENTRI" (General Trial) to enter the information.”
 
 ### How to fill in the Deviation tab?
 
